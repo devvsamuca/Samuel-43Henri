@@ -16,3 +16,9 @@ git status
 git commit -a
 git status
 git push -u origin main
+npm help
+npm access
+npm help access
+npm install n
+npm install -g n
+npm help run
